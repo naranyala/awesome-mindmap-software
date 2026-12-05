@@ -114,6 +114,7 @@ Don't want to read 400 lines? (Though we'd love you to.)
 - **[mindmapvault](https://github.com/mindmapvault/mindmapvault-server)** — AGPL-3.0 · Docker self-host · 🟢 (new/small) — Zero-knowledge-encrypted mindmap server.
 - **[SmallSO (小书匠)](https://github.com/suziwen/markdownxiaoshujiang)** — license *(unverified)* · 🟢 (~1.7k★, active) — Local-first Chinese note app shipped with a built-in mindmap editor.
 - **[lx-doc](https://github.com/wanglin2/lx-doc)** — license *(unverified)* · 🟡 (~330★) — Self-hosted cloud docs suite including mindmap/whiteboard modes.
+- **[Slatebox](https://github.com/Slatebox/slatebox)** — MIT · Web + self-host (one Docker container) · 🟢 (new public repo Nov 2026, very active) — Real-time team canvas for mind maps, flowcharts and boards; guests join without an account; Mermaid `mindmap` text in and out; agents (Claude, ChatGPT, Cursor) read and edit maps through its MCP server.
 
 ### Text- & markdown-based map generators
 
