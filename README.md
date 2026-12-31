@@ -115,6 +115,8 @@ Don't want to read 400 lines? (Though we'd love you to.)
 - **[SmallSO (小书匠)](https://github.com/suziwen/markdownxiaoshujiang)** — license *(unverified)* · 🟢 (~1.7k★, active) — Local-first Chinese note app shipped with a built-in mindmap editor.
 - **[lx-doc](https://github.com/wanglin2/lx-doc)** — license *(unverified)* · 🟡 (~330★) — Self-hosted cloud docs suite including mindmap/whiteboard modes.
 
+- **[Enramada Community](https://github.com/sharpccess/Enramada-Community)** — AGPL-3.0 · Self-host (Docker) · 🟢 — Free, open-source, self-hosted mind-map editor whose maps look like living organisms. Full visual editor, maps stored only on your server.
+
 ### Text- & markdown-based map generators
 
 - **[markmap](https://github.com/markmap/markmap)** — MIT · 🟢 (~13.8k★, very active Nov 2026) — *The* Markdown → interactive mindmap tool.
